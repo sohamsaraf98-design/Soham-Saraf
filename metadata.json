@@ -1,0 +1,5 @@
+{
+  "name": "PyDebug Assistant",
+  "description": "An AI-powered tool to help Python developers understand and fix code errors and tracebacks.",
+  "requestFramePermissions": []
+}
